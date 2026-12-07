@@ -26,6 +26,7 @@ Quy tắc chung cho mọi vai trò (thứ bậc, nguồn thông tin, quyền ghi
 hfr/
 ├── README.md
 ├── CLAUDE.md                 ← Claude Code tự đọc ở mọi phiên: trỏ tới quy tắc chung
+├── run-guide.md              ← lời nhắn chép-dán để chạy đội AI tuần tự từng bước
 ├── AGENTS.md                 ← Antigravity (Gemini) tự đọc ở mọi phiên: cùng nội dung với CLAUDE.md
 ├── .claude/                  ← agent con và lệnh /hfr-run cho Claude Code
 ├── .agents/                  ← agent con và lệnh /hfr-run cho Antigravity (giữ giống .claude/)
